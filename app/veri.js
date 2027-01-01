@@ -1,1 +1,1 @@
-window.HABERLER = {"tarih":"2026-12-31T12:59:58.354Z","gecen":[]};
+window.HABERLER = {"tarih":"2027-01-01T13:33:44.795Z","gecen":[]};
